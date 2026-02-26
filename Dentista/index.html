@@ -1,0 +1,774 @@
+<!doctype html>
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Home - Clínica Dental Premium</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/tailwind-config.js"></script>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display"
+  >
+    <div class="relative flex min-h-screen w-full flex-col">
+      <!-- Navigation -->
+      <header
+        class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md px-6 lg:px-20 py-4 sticky top-0 z-50"
+      >
+        <div class="flex items-center gap-4">
+          <a href="index.html" class="flex items-center gap-4 group">
+            <div
+              class="text-primary size-8 group-hover:scale-110 transition-transform"
+            >
+              <svg
+                fill="none"
+                viewbox="0 0 48 48"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+            </div>
+            <h2
+              class="text-slate-900 dark:text-white text-xl font-extrabold leading-tight tracking-tight group-hover:text-primary transition-colors"
+            >
+              Clínica Dental Premium
+            </h2>
+          </a>
+        </div>
+        <div class="hidden md:flex flex-1 justify-end gap-8 items-center">
+          <nav class="flex items-center gap-8">
+            <a
+              class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-primary transition-colors"
+              href="index.html"
+              >Inicio</a
+            >
+            <a
+              class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-primary transition-colors"
+              href="html/especialistas.html"
+              >Especialidades</a
+            >
+            <a
+              class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-primary transition-colors"
+              href="html/servicios.html"
+              >Servicios</a
+            >
+            <a
+              class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-primary transition-colors"
+              href="#contacto"
+              >Contacto</a
+            >
+          </nav>
+          <a
+            href="html/reserva.html"
+            class="flex min-w-[120px] cursor-pointer items-center justify-center rounded-lg h-10 px-5 bg-primary text-white text-sm font-bold tracking-wide hover:brightness-110 transition-all shadow-lg shadow-primary/20"
+          >
+            Pedir Cita
+          </a>
+        </div>
+      </header>
+      <main class="flex-1">
+        <!-- Hero Section -->
+        <section class="px-6 lg:px-20 py-10">
+          <div class="max-w-7xl mx-auto">
+            <div
+              class="relative min-h-[560px] w-full overflow-hidden rounded-3xl bg-slate-100"
+            >
+              <div
+                class="absolute inset-0 bg-gradient-to-r from-slate-900/80 via-slate-900/40 to-transparent z-10"
+              ></div>
+              <img
+                alt="Smiling patient"
+                class="absolute inset-0 h-full w-full object-cover"
+                data-alt="Happy patient smiling in a dental office"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQ-7jobRyfXS9SR5h-XSxWM5yiNIoi7iQdZc3uVrUB7_ktJ86yPTXfj_CHVvUm3zwyF3HmOTzLVOLtN5KCsVsSey4iuT6ByYqyJ5NXyDfSZi0hJ6KkQgcCwwIIzfWrmZ1Mg2D9ocMoq-yosq2oXZauua6C04S9u2yyuLCPuLimQ4EXCOkAVjZaJcXuNmJKqZxNfc_oipDtt7syerlI7MKsUFFsDGTh-CEdHwJS0mhcv3SYsLCaXb7_RNdcNR-L1GPPyZG52XIv6C9k"
+              />
+              <div
+                class="relative z-20 flex h-full flex-col justify-center px-8 lg:px-16 py-20 max-w-2xl"
+              >
+                <span
+                  class="animate-on-scroll mb-4 inline-block rounded-full bg-primary/20 px-4 py-1 text-sm font-bold text-primary backdrop-blur-sm"
+                  >Cuidado de Excelencia</span
+                >
+                <h1
+                  class="animate-on-scroll delay-100 text-white text-5xl lg:text-7xl font-black leading-[1.1] tracking-tight mb-6"
+                >
+                  Tu sonrisa, nuestra prioridad
+                </h1>
+                <p
+                  class="animate-on-scroll delay-200 text-slate-100 text-lg lg:text-xl font-medium leading-relaxed mb-10 opacity-90"
+                >
+                  Excelencia dental con tecnología de vanguardia y un equipo
+                  humano dedicado a transformar tu bienestar bucodental.
+                </p>
+                <div class="animate-on-scroll delay-300 flex flex-wrap gap-4">
+                  <a
+                    href="html/reserva.html"
+                    class="flex items-center justify-center rounded-xl bg-primary px-8 py-4 text-base font-bold text-white hover:scale-105 transition-transform shadow-xl shadow-primary/30"
+                  >
+                    Agendar Cita Ahora
+                  </a>
+                  <a
+                    href="html/servicios.html"
+                    class="flex items-center justify-center rounded-xl bg-white/10 backdrop-blur-md border border-white/20 px-8 py-4 text-base font-bold text-white hover:bg-white/20 transition-all"
+                  >
+                    Ver Servicios
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Why Choose Us -->
+        <section class="px-6 lg:px-20 py-20">
+          <div class="max-w-7xl mx-auto">
+            <div class="mb-16 animate-on-scroll">
+              <h2
+                class="text-slate-900 dark:text-slate-100 text-4xl font-black tracking-tight mb-4"
+              >
+                Por qué elegirnos
+              </h2>
+              <p
+                class="text-slate-600 dark:text-slate-400 text-lg max-w-2xl leading-relaxed"
+              >
+                Combinamos años de experiencia clínica con la tecnología más
+                avanzada del mercado para ofrecerte resultados excepcionales y
+                una experiencia sin dolor.
+              </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <div
+                class="animate-on-scroll delay-100 group flex flex-col gap-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 p-8 hover:border-primary/50 transition-all hover:shadow-2xl hover:shadow-primary/5"
+              >
+                <div
+                  class="size-14 flex items-center justify-center rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors"
+                >
+                  <span class="material-symbols-outlined text-3xl"
+                    >biotech</span
+                  >
+                </div>
+                <div>
+                  <h3
+                    class="text-slate-900 dark:text-slate-100 text-xl font-bold mb-3"
+                  >
+                    Tecnología Avanzada
+                  </h3>
+                  <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Utilizamos escáneres 3D y equipos de última generación para
+                    diagnósticos precisos y mínimamente invasivos.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="animate-on-scroll delay-200 group flex flex-col gap-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 p-8 hover:border-primary/50 transition-all hover:shadow-2xl hover:shadow-primary/5"
+              >
+                <div
+                  class="size-14 flex items-center justify-center rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors"
+                >
+                  <span class="material-symbols-outlined text-3xl"
+                    >verified_user</span
+                  >
+                </div>
+                <div>
+                  <h3
+                    class="text-slate-900 dark:text-slate-100 text-xl font-bold mb-3"
+                  >
+                    Equipo Especializado
+                  </h3>
+                  <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Nuestros especialistas cuentan con formación internacional y
+                    décadas de experiencia clínica combinada.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="animate-on-scroll delay-300 group flex flex-col gap-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 p-8 hover:border-primary/50 transition-all hover:shadow-2xl hover:shadow-primary/5"
+              >
+                <div
+                  class="size-14 flex items-center justify-center rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors"
+                >
+                  <span class="material-symbols-outlined text-3xl">spa</span>
+                </div>
+                <div>
+                  <h3
+                    class="text-slate-900 dark:text-slate-100 text-xl font-bold mb-3"
+                  >
+                    Ambiente Premium
+                  </h3>
+                  <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Instalaciones diseñadas para tu relax, con espacios amplios
+                    y luminosos que eliminan el estrés dental.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Testimonials -->
+        <section class="bg-primary/5 dark:bg-slate-900 py-24 px-6 lg:px-20">
+          <div class="max-w-7xl mx-auto">
+            <div
+              class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 animate-on-scroll"
+            >
+              <div>
+                <h2
+                  class="text-slate-900 dark:text-slate-100 text-4xl font-black tracking-tight mb-4"
+                >
+                  Testimonios de nuestros pacientes
+                </h2>
+                <p class="text-slate-600 dark:text-slate-400 text-lg">
+                  La satisfacción de quienes confían en nosotros es nuestra
+                  mayor recompensa.
+                </p>
+              </div>
+            </div>
+            <div
+              class="overflow-hidden w-full relative animate-on-scroll delay-200"
+            >
+              <!-- Gradient masks for smooth fade on edges -->
+              <div
+                class="absolute inset-y-0 left-0 w-12 lg:w-32 bg-gradient-to-r from-background-light dark:from-background-dark to-transparent z-10 pointer-events-none"
+              ></div>
+              <div
+                class="absolute inset-y-0 right-0 w-12 lg:w-32 bg-gradient-to-l from-background-light dark:from-background-dark to-transparent z-10 pointer-events-none"
+              ></div>
+
+              <div class="animate-marquee gap-8 pb-8">
+                <!-- Group 1 -->
+                <div class="flex gap-8">
+                  <!-- Testimonial 1 -->
+                  <div
+                    class="flex-none w-[320px] md:w-[400px] bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700"
+                  >
+                    <div class="flex gap-1 mb-6 text-yellow-400">
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                    </div>
+                    <p
+                      class="text-slate-700 dark:text-slate-300 text-lg italic mb-8 leading-relaxed"
+                    >
+                      "La mejor experiencia dental que he tenido. El trato es
+                      exquisito y los resultados increíblemente naturales. ¡Ya
+                      no tengo miedo de ir al dentista!"
+                    </p>
+                    <div class="flex items-center gap-4">
+                      <div
+                        class="size-12 rounded-full bg-primary/20 text-primary flex justify-center items-center font-bold text-xl"
+                      >
+                        M
+                      </div>
+                      <div>
+                        <h4
+                          class="text-slate-900 dark:text-slate-100 font-bold"
+                        >
+                          María García
+                        </h4>
+                        <p class="text-slate-500 text-sm">
+                          Paciente desde 2021
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Testimonial 2 -->
+                  <div
+                    class="flex-none w-[320px] md:w-[400px] bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700"
+                  >
+                    <div class="flex gap-1 mb-6 text-yellow-400">
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                    </div>
+                    <p
+                      class="text-slate-700 dark:text-slate-300 text-lg italic mb-8 leading-relaxed"
+                    >
+                      "Profesionales de pies a cabeza. Me sentí seguro durante
+                      todo el tratamiento de implantes. La tecnología que usan
+                      es impresionante."
+                    </p>
+                    <div class="flex items-center gap-4">
+                      <div
+                        class="size-12 rounded-full bg-blue-100 text-blue-600 flex justify-center items-center font-bold text-xl"
+                      >
+                        J
+                      </div>
+                      <div>
+                        <h4
+                          class="text-slate-900 dark:text-slate-100 font-bold"
+                        >
+                          Juan Pérez
+                        </h4>
+                        <p class="text-slate-500 text-sm">
+                          Tratamiento de Implantes
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Testimonial 3 -->
+                  <div
+                    class="flex-none w-[320px] md:w-[400px] bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700"
+                  >
+                    <div class="flex gap-1 mb-6 text-yellow-400">
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                    </div>
+                    <p
+                      class="text-slate-700 dark:text-slate-300 text-lg italic mb-8 leading-relaxed"
+                    >
+                      "El diseño de mi nueva sonrisa superó todas mis
+                      expectativas. Un cambio de vida total. Recomiendo la
+                      clínica al 100% por su calidez."
+                    </p>
+                    <div class="flex items-center gap-4">
+                      <div
+                        class="size-12 rounded-full bg-pink-100 text-pink-600 flex justify-center items-center font-bold text-xl"
+                      >
+                        A
+                      </div>
+                      <div>
+                        <h4
+                          class="text-slate-900 dark:text-slate-100 font-bold"
+                        >
+                          Ana Belén
+                        </h4>
+                        <p class="text-slate-500 text-sm">Diseño de Sonrisa</p>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Testimonial 4 -->
+                  <div
+                    class="flex-none w-[320px] md:w-[400px] bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700"
+                  >
+                    <div class="flex gap-1 mb-6 text-yellow-400">
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                    </div>
+                    <p
+                      class="text-slate-700 dark:text-slate-300 text-lg italic mb-8 leading-relaxed"
+                    >
+                      "Lleve a mi hijo por primera vez y la Odontopediatra fue
+                      un amor. Logró que se sintiera tranquilo y sin dolor.
+                      Excelente servicio."
+                    </p>
+                    <div class="flex items-center gap-4">
+                      <div
+                        class="size-12 rounded-full bg-green-100 text-green-600 flex justify-center items-center font-bold text-xl"
+                      >
+                        L
+                      </div>
+                      <div>
+                        <h4
+                          class="text-slate-900 dark:text-slate-100 font-bold"
+                        >
+                          Laura Gómez
+                        </h4>
+                        <p class="text-slate-500 text-sm">Odontopediatría</p>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Testimonial 5 -->
+                  <div
+                    class="flex-none w-[320px] md:w-[400px] bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700"
+                  >
+                    <div class="flex gap-1 mb-6 text-yellow-400">
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                    </div>
+                    <p
+                      class="text-slate-700 dark:text-slate-300 text-lg italic mb-8 leading-relaxed"
+                    >
+                      "Me hice un blanqueamiento y los resultados fueron
+                      inmediatos y sin sensibilidad posterior. Todo el equipo es
+                      muy profesional."
+                    </p>
+                    <div class="flex items-center gap-4">
+                      <div
+                        class="size-12 rounded-full bg-purple-100 text-purple-600 flex justify-center items-center font-bold text-xl"
+                      >
+                        C
+                      </div>
+                      <div>
+                        <h4
+                          class="text-slate-900 dark:text-slate-100 font-bold"
+                        >
+                          Carlos Ruiz
+                        </h4>
+                        <p class="text-slate-500 text-sm">Estética Dental</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Group 2 (Duplicate for infinite scroll) -->
+                <div class="flex gap-8" aria-hidden="true">
+                  <!-- Testimonial 1 -->
+                  <div
+                    class="flex-none w-[320px] md:w-[400px] bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700"
+                  >
+                    <div class="flex gap-1 mb-6 text-yellow-400">
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                    </div>
+                    <p
+                      class="text-slate-700 dark:text-slate-300 text-lg italic mb-8 leading-relaxed"
+                    >
+                      "La mejor experiencia dental que he tenido. El trato es
+                      exquisito y los resultados increíblemente naturales. ¡Ya
+                      no tengo miedo de ir al dentista!"
+                    </p>
+                    <div class="flex items-center gap-4">
+                      <div
+                        class="size-12 rounded-full bg-primary/20 text-primary flex justify-center items-center font-bold text-xl"
+                      >
+                        M
+                      </div>
+                      <div>
+                        <h4
+                          class="text-slate-900 dark:text-slate-100 font-bold"
+                        >
+                          María García
+                        </h4>
+                        <p class="text-slate-500 text-sm">
+                          Paciente desde 2021
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Testimonial 2 -->
+                  <div
+                    class="flex-none w-[320px] md:w-[400px] bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700"
+                  >
+                    <div class="flex gap-1 mb-6 text-yellow-400">
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                    </div>
+                    <p
+                      class="text-slate-700 dark:text-slate-300 text-lg italic mb-8 leading-relaxed"
+                    >
+                      "Profesionales de pies a cabeza. Me sentí seguro durante
+                      todo el tratamiento de implantes. La tecnología que usan
+                      es impresionante."
+                    </p>
+                    <div class="flex items-center gap-4">
+                      <div
+                        class="size-12 rounded-full bg-blue-100 text-blue-600 flex justify-center items-center font-bold text-xl"
+                      >
+                        J
+                      </div>
+                      <div>
+                        <h4
+                          class="text-slate-900 dark:text-slate-100 font-bold"
+                        >
+                          Juan Pérez
+                        </h4>
+                        <p class="text-slate-500 text-sm">
+                          Tratamiento de Implantes
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Testimonial 3 -->
+                  <div
+                    class="flex-none w-[320px] md:w-[400px] bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700"
+                  >
+                    <div class="flex gap-1 mb-6 text-yellow-400">
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                    </div>
+                    <p
+                      class="text-slate-700 dark:text-slate-300 text-lg italic mb-8 leading-relaxed"
+                    >
+                      "El diseño de mi nueva sonrisa superó todas mis
+                      expectativas. Un cambio de vida total. Recomiendo la
+                      clínica al 100% por su calidez."
+                    </p>
+                    <div class="flex items-center gap-4">
+                      <div
+                        class="size-12 rounded-full bg-pink-100 text-pink-600 flex justify-center items-center font-bold text-xl"
+                      >
+                        A
+                      </div>
+                      <div>
+                        <h4
+                          class="text-slate-900 dark:text-slate-100 font-bold"
+                        >
+                          Ana Belén
+                        </h4>
+                        <p class="text-slate-500 text-sm">Diseño de Sonrisa</p>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Testimonial 4 -->
+                  <div
+                    class="flex-none w-[320px] md:w-[400px] bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700"
+                  >
+                    <div class="flex gap-1 mb-6 text-yellow-400">
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                    </div>
+                    <p
+                      class="text-slate-700 dark:text-slate-300 text-lg italic mb-8 leading-relaxed"
+                    >
+                      "Lleve a mi hijo por primera vez y la Odontopediatra fue
+                      un amor. Logró que se sintiera tranquilo y sin dolor.
+                      Excelente servicio."
+                    </p>
+                    <div class="flex items-center gap-4">
+                      <div
+                        class="size-12 rounded-full bg-green-100 text-green-600 flex justify-center items-center font-bold text-xl"
+                      >
+                        L
+                      </div>
+                      <div>
+                        <h4
+                          class="text-slate-900 dark:text-slate-100 font-bold"
+                        >
+                          Laura Gómez
+                        </h4>
+                        <p class="text-slate-500 text-sm">Odontopediatría</p>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Testimonial 5 -->
+                  <div
+                    class="flex-none w-[320px] md:w-[400px] bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700"
+                  >
+                    <div class="flex gap-1 mb-6 text-yellow-400">
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                      <span class="material-symbols-outlined fill-1">star</span>
+                    </div>
+                    <p
+                      class="text-slate-700 dark:text-slate-300 text-lg italic mb-8 leading-relaxed"
+                    >
+                      "Me hice un blanqueamiento y los resultados fueron
+                      inmediatos y sin sensibilidad posterior. Todo el equipo es
+                      muy profesional."
+                    </p>
+                    <div class="flex items-center gap-4">
+                      <div
+                        class="size-12 rounded-full bg-purple-100 text-purple-600 flex justify-center items-center font-bold text-xl"
+                      >
+                        C
+                      </div>
+                      <div>
+                        <h4
+                          class="text-slate-900 dark:text-slate-100 font-bold"
+                        >
+                          Carlos Ruiz
+                        </h4>
+                        <p class="text-slate-500 text-sm">Estética Dental</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- CTA Section -->
+        <section class="px-6 lg:px-20 py-20">
+          <div
+            class="max-w-7xl mx-auto rounded-3xl bg-slate-900 text-white overflow-hidden relative"
+          >
+            <div class="absolute inset-0 opacity-20">
+              <img
+                alt="Modern dental lab"
+                class="w-full h-full object-cover"
+                data-alt="High tech dental laboratory pattern"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-Ugd6WVQhn3VcGU29_OMebLE0LmgDVKMbVd3Bg0OLQulX5Yj1K8ULdhvel1uS3XUkvQeJDlZLgvFpfYXhWSIFTRjPSHHTJXw_El7ZYW1_nxeneBY065XXDuIzFz6k0R0eqTtowVXmFsrCoS3lU3hJnrDvPAmSeLizaDO6VKM40C-_uSqkQQfzkwwcKlN3aVupLe8HKff6PVynZ4KBDncifpk2XqgwIFAfGmu5fPXMdqR_ovjGVQaf3TB9FuvQTdONnuiuknwmwAVM"
+              />
+            </div>
+            <div
+              class="relative z-10 p-10 lg:p-20 flex flex-col items-center text-center animate-on-scroll"
+            >
+              <h2 class="text-4xl lg:text-5xl font-black mb-6 max-w-3xl">
+                ¿Listo para transformar tu sonrisa?
+              </h2>
+              <p class="text-slate-300 text-lg lg:text-xl max-w-2xl mb-12">
+                Únete a los más de 5,000 pacientes que ya confían en nosotros.
+                La primera consulta de valoración es gratuita.
+              </p>
+              <a
+                href="html/reserva.html"
+                class="inline-block bg-primary hover:bg-primary/90 text-white font-bold px-10 py-4 rounded-xl text-lg shadow-2xl shadow-primary/40 transition-all hover:scale-105"
+              >
+                Agendar Cita en Línea
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+      <!-- Footer -->
+      <footer
+        class="border-t border-slate-200 dark:border-slate-800 px-6 lg:px-20 py-12 bg-white dark:bg-background-dark"
+      >
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+          <div class="col-span-1 md:col-span-1">
+            <div class="flex items-center gap-3 mb-6">
+              <div class="text-primary size-8">
+                <svg
+                  fill="none"
+                  viewbox="0 0 48 48"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z"
+                    fill="currentColor"
+                  ></path>
+                </svg>
+              </div>
+              <h2
+                class="text-slate-900 dark:text-slate-100 text-xl font-extrabold tracking-tight"
+              >
+                Dental Premium
+              </h2>
+            </div>
+            <p
+              class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed"
+            >
+              Elevando el estándar del cuidado dental a través de la innovación,
+              el confort y la personalización.
+            </p>
+          </div>
+          <div>
+            <h4 class="text-slate-900 dark:text-slate-100 font-bold mb-6">
+              Enlaces Rápidos
+            </h4>
+            <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400">
+              <li>
+                <a
+                  class="hover:text-primary transition-colors"
+                  href="index.html"
+                  >Inicio</a
+                >
+              </li>
+              <li>
+                <a
+                  class="hover:text-primary transition-colors"
+                  href="html/especialistas.html"
+                  >Especialidades</a
+                >
+              </li>
+              <li>
+                <a
+                  class="hover:text-primary transition-colors"
+                  href="html/servicios.html"
+                  >Servicios</a
+                >
+              </li>
+              <li>
+                <a
+                  class="hover:text-primary transition-colors"
+                  href="html/reserva.html"
+                  >Agendar Cita</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4
+              class="text-slate-900 dark:text-slate-100 font-bold mb-6"
+              id="contacto"
+            >
+              Contacto
+            </h4>
+            <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400">
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >location_on</span
+                >
+                Av. Principal 123, Madrid
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >call</span
+                >
+                +34 912 345 678
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-xl"
+                  >mail</span
+                >
+                contacto@dentalpremium.com
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-slate-900 dark:text-slate-100 font-bold mb-6">
+              Síguenos
+            </h4>
+            <div class="flex gap-4">
+              <a
+                class="size-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all"
+                href="https://instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="material-symbols-outlined text-xl">public</span>
+              </a>
+              <a
+                class="size-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all"
+                href="https://facebook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="material-symbols-outlined text-xl">groups</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div
+          class="max-w-7xl mx-auto border-t border-slate-100 dark:border-slate-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4"
+        >
+          <p class="text-slate-400 text-xs">
+            © 2024 Clínica Dental Premium. Todos los derechos reservados.
+          </p>
+          <div class="flex gap-6 text-xs text-slate-400">
+            <a class="hover:text-primary transition-colors cursor-pointer"
+              >Aviso Legal</a
+            >
+            <a class="hover:text-primary transition-colors cursor-pointer"
+              >Privacidad</a
+            >
+            <a class="hover:text-primary transition-colors cursor-pointer"
+              >Cookies</a
+            >
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
